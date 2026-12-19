@@ -204,11 +204,13 @@
             on:click={() => {
               menu = null;
               onAdjustBackground();
-            }}>Move / resize</button
+            }}
           >
-          <button class="btn boxed" on:click={pickBackground} disabled={backgroundLoading}
-            >{backgroundLoading ? 'Adding…' : 'Replace'}</button
-          >
+            Move / resize
+          </button>
+          <button class="btn boxed" on:click={pickBackground} disabled={backgroundLoading}>
+            {backgroundLoading ? 'Adding…' : 'Replace'}
+          </button>
           <button class="btn boxed danger" on:click={onRemoveBackground}>Remove</button>
         </div>
       {:else}
@@ -242,8 +244,10 @@
             on:click={() => {
               onCancelTimer();
               menu = null;
-            }}>Stop timer</button
+            }}
           >
+            Stop timer
+          </button>
         </div>
       {:else}
         <div class="times">

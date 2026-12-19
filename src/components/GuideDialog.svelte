@@ -96,15 +96,19 @@
           class="btn icon"
           aria-label="Fewer rows"
           disabled={draftRepeatCount <= 1}
-          on:click={() => step(-1)}><Icon name="minus" size={18} /></button
+          on:click={() => step(-1)}
         >
+          <Icon name="minus" size={18} />
+        </button>
         <output aria-live="polite">{draftRepeatCount}</output>
         <button
           class="btn icon"
           aria-label="More rows"
           disabled={draftRepeatCount >= maxRepeats}
-          on:click={() => step(1)}><Icon name="plus" size={18} /></button
+          on:click={() => step(1)}
         >
+          <Icon name="plus" size={18} />
+        </button>
       </div>
     </div>
 
@@ -127,13 +131,13 @@
     <div class="foot">
       {#if guideText}
         <button class="btn boxed" on:click={onAdjust}><Icon name="move" />Move / resize</button>
-        <button class="btn boxed danger" on:click={() => onPlace('', repeatCount, guideSize)}
-          ><Icon name="trash" />Remove</button
-        >
+        <button class="btn boxed danger" on:click={() => onPlace('', repeatCount, guideSize)}>
+          <Icon name="trash" />Remove
+        </button>
       {/if}
-      <button class="btn primary" on:click={placeGuide} disabled={!fontReady}
-        >{guideText ? 'Update guide' : 'Put on board'}</button
-      >
+      <button class="btn primary" on:click={placeGuide} disabled={!fontReady}>
+        {guideText ? 'Update guide' : 'Put on board'}
+      </button>
     </div>
   </div>
 </Modal>
