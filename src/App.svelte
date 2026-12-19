@@ -375,16 +375,18 @@
           {#if editingGuide || editingBackground}
             <div class="guide-edit" role="status">
               <Icon name="move" size={18} />
-              <span
-                >Drag the {editingBackground ? 'picture' : 'guide'} to move it. Drag the corner to resize.</span
-              >
+              <span>
+                Drag the {editingBackground ? 'picture' : 'guide'} to move it. Drag the corner to resize.
+              </span>
               <button
                 class="btn sel"
                 on:click={() => {
                   editingGuide = false;
                   editingBackground = false;
-                }}>Done</button
+                }}
               >
+                Done
+              </button>
             </div>
           {/if}
           <div class="zoom" role="group" aria-label="Zoom">
@@ -393,22 +395,27 @@
               aria-label="Zoom out"
               title="Zoom out"
               disabled={camera.zoom <= ZOOM_MIN}
-              on:click={() => changeZoom(-1)}><Icon name="minus" size={18} /></button
+              on:click={() => changeZoom(-1)}
             >
+              <Icon name="minus" size={18} />
+            </button>
             <button
               class="zoom-level"
               title="Reset view"
               aria-label={`Zoom ${Math.round(camera.zoom * 100)}%. Reset view`}
               on:click={() => (camera = { ...DEFAULT_CAMERA })}
-              ><span aria-live="polite">{Math.round(camera.zoom * 100)}%</span></button
             >
+              <span aria-live="polite">{Math.round(camera.zoom * 100)}%</span>
+            </button>
             <button
               class="btn icon"
               aria-label="Zoom in"
               title="Zoom in"
               disabled={camera.zoom >= ZOOM_MAX}
-              on:click={() => changeZoom(1)}><Icon name="plus" size={18} /></button
+              on:click={() => changeZoom(1)}
             >
+              <Icon name="plus" size={18} />
+            </button>
           </div>
         </div>
       </section>
@@ -443,8 +450,10 @@
         on:click={() => {
           exportError = '';
           backgroundError = '';
-        }}><Icon name="close" size={18} /></button
+        }}
       >
+        <Icon name="close" size={18} />
+      </button>
     </div>
   {/if}
 </div>

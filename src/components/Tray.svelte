@@ -164,8 +164,10 @@
             class="btn boxed"
             class:sel={speed === option.value}
             aria-pressed={speed === option.value}
-            on:click={() => setSpeed(option.value)}>{option.label}</button
+            on:click={() => setSpeed(option.value)}
           >
+            {option.label}
+          </button>
         {/each}
       </div>
     </Popover>

@@ -134,8 +134,10 @@
     <em
       style={`font-family:${guideFontFamily(selected.id)}`}
       class:loading={!loaded.includes(selected.id)}
-      aria-hidden="true">agqt</em
+      aria-hidden="true"
     >
+      agqt
+    </em>
   {/if}
   <Icon name="chev" size={18} />
 </button>
@@ -169,9 +171,9 @@
             on:keydown={listKey}
             on:pointermove={() => (active = index)}
           >
-            <span class="tick"
-              >{#if font.id === value}<Icon name="check" size={16} />{/if}</span
-            >
+            <span class="tick">
+              {#if font.id === value}<Icon name="check" size={16} />{/if}
+            </span>
             <span class="name">{font.label}</span>
             {#if failed.includes(font.id)}
               <small>Not loaded</small>
@@ -179,8 +181,10 @@
               <em
                 style={`font-family:${guideFontFamily(font.id)}`}
                 class:loading={!loaded.includes(font.id)}
-                aria-hidden="true">agqt</em
+                aria-hidden="true"
               >
+                agqt
+              </em>
             {/if}
           </div>
         {/each}
